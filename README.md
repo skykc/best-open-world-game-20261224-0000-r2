@@ -1,8 +1,8 @@
 # TIDEBRIDGE VALE — every bridge you raise drowns another road
 
-[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/skykc/best-open-world-game-20261224-0000-r2/rank.svg)](https://make.fun/c/best-open-world-game-20261224-0000)
-[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/skykc/best-open-world-game-20261224-0000-r2/reward.svg)](https://make.fun/c/best-open-world-game-20261224-0000)
-[![built for make.fun](https://img.shields.io/badge/built%20for-make.fun-2e7a8c)](https://make.fun/c/best-open-world-game-20261224-0000/kit)
+[![make.fun](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/skykc/best-open-world-game-20261224-0000-r2/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/skykc/best-open-world-game-20261224-0000-r2/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
 
 An open-world courier game in the browser: **8 districts** ring a drowned
 lake, holding **32 named landmarks**, **64 delivery contracts**,
@@ -51,3 +51,5 @@ network request and no library: a hand-rolled perspective renderer
 ## License
 
 MIT — see `LICENSE`.
+
+Entered on [make.fun](https://make.fun/bounty/best-open-world-game-20261224-0000?ref=6en97dxm).
